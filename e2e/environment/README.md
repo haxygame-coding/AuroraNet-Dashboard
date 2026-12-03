@@ -1,7 +1,7 @@
 # Dashboard E2E environment
 
 Run `bash create-test-env.sh` from this directory, then build and run the
-dashboard tests as described in [the E2E guide](../CLAUDE.md).
+dashboard tests.
 
 The default images are `ghcr.io/haxygame-coding/management-cloud:main`,
 `ghcr.io/haxygame-coding/auroranet-proxy:main`, and `ghcr.io/haxygame-coding/signal:main`.
@@ -36,7 +36,7 @@ npx playwright test --config=e2e/playwright.config.ts reverse-proxy-target-acces
 ```
 
 Install the dashboard dependencies and Playwright Chromium before running these
-commands, following [the E2E guide](../CLAUDE.md). The test creates and edits
+commands. The test creates and edits
 targets through the dashboard, then sends real HTTPS requests through the proxy
 to a local HTTP upstream. Its direct proxy-cluster target exercises management
 and proxy access control without requiring an enrolled peer or an overlay
