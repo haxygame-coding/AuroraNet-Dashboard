@@ -83,9 +83,9 @@ the variant differences are documented in [`docker/README.md`](docker/README.md)
 
 ## Related
 
-- [AuroraNet](../auroranet-0.71.6/README.md): the server, agent and network
+- [AuroraNet](../auroranet/README.md): the server, agent and network
   services.
-- [Guides](../auroranet-0.71.6/docs/guides/README.md): installation and
+- [Guides](../auroranet/docs/guides/README.md): installation and
   operations documentation.
 
 ## License
